@@ -10,7 +10,7 @@ export const projects = [
     description:
       "Placeholder project. Replace with a short summary of the business problem, the data involved, and the outcome.",
     stack: ["Python", "Pandas", "SQL"],
-    image: null, // e.g. "/projects/sales-dashboard.png"
+    image: "/projects/sales-analytics-dashboard.svg",
     github: null, // e.g. "https://github.com/your-repo"
     demo: null, // e.g. "https://your-demo-link.com"
   },
@@ -22,7 +22,7 @@ export const projects = [
     description:
       "Placeholder project. Replace with a short summary of the reporting goal, the data sources, and the key visuals delivered.",
     stack: ["Power BI", "DAX", "Power Query"],
-    image: null,
+    image: "/projects/business-performance-dashboard.svg",
     github: null,
     demo: null,
   },
@@ -34,7 +34,7 @@ export const projects = [
     description:
       "Placeholder project. Replace with a short summary of the platform, its core modules, and who it was built for.",
     stack: ["React", "Node.js", "MongoDB"],
-    image: null,
+    image: "/projects/management-service-platform.svg",
     github: null,
     demo: null,
   },
@@ -46,7 +46,7 @@ export const projects = [
     description:
       "Placeholder project. Replace with a short summary of the model type, the training data, and what it predicts or recommends.",
     stack: ["Python", "scikit-learn", "Pandas"],
-    image: null,
+    image: "/projects/prediction-recommendation-system.svg",
     github: null,
     demo: null,
   },
@@ -58,7 +58,7 @@ export const projects = [
     description:
       "Placeholder project. Replace with a short summary of the pipeline, the automation involved, and the reporting produced.",
     stack: ["Python", "SQL", "Automation"],
-    image: null,
+    image: "/projects/data-processing-analytics-system.svg",
     github: null,
     demo: null,
   },
@@ -70,7 +70,7 @@ export const projects = [
     description:
       "Placeholder project. Replace with a short summary of the internal tool, the workflow it supports, and its impact.",
     stack: ["React", "Tailwind CSS", "REST API"],
-    image: null,
+    image: "/projects/internal-tooling-interface.svg",
     github: null,
     demo: null,
   },

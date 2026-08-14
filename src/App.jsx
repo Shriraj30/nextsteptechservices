@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -12,6 +13,10 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
 export default function App() {
+  // Name of the project a visitor clicked "Request Demo" on, if any.
+  // Passed down to Contact so it can pre-fill the message field.
+  const [demoProject, setDemoProject] = useState(null);
+
   return (
     <div className="bg-void min-h-screen font-body overflow-x-hidden">
       <Navbar />
@@ -19,13 +24,13 @@ export default function App() {
         <Hero />
         <About />
         <Services />
-        <Projects />
+        <Projects onRequestDemo={setDemoProject} />
         <Internships />
         <Process />
         <WhyNextStep />
         <WhoWeServe />
         <FAQ />
-        <Contact />
+        <Contact prefillProject={demoProject} />
       </main>
       <Footer />
     </div>

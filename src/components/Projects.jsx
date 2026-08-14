@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, ImageOff } from "lucide-react";
 import { projects, filters } from "../data/projects";
 
-export default function Projects() {
+export default function Projects({ onRequestDemo }) {
   const [active, setActive] = useState("all");
   const visible =
     active === "all" ? projects : projects.filter((p) => p.category === active);
@@ -86,10 +86,11 @@ export default function Projects() {
                     ))}
                   </div>
                   <a
-                    href={p.demo || p.github || "#contact"}
+                    href="#contact"
+                    onClick={() => onRequestDemo?.(p.title)}
                     className="inline-flex items-center gap-1.5 font-mono text-[11px] tracking-widest2 uppercase text-ink hover:text-blue-bright transition-colors"
                   >
-                    View Project <ArrowUpRight size={13} />
+                    Request Demo <ArrowUpRight size={13} />
                   </a>
                 </div>
               </motion.article>

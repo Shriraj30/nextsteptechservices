@@ -1,0 +1,43 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1A2131" stroke-width="1" opacity="0.5"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E7BFA" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3E7BFA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="400" fill="#0A0E16"/>
+  <rect width="640" height="400" fill="url(#grid)"/>
+  <rect width="640" height="180" fill="url(#fade)"/>
+
+  
+  <rect x="60" y="110" width="520" height="240" fill="#0D1220" stroke="#242C40" stroke-width="1"/>
+  <rect x="60" y="110" width="130" height="240" fill="#0A0E16" stroke="#1A2131" stroke-width="1"/>
+  <rect x="76" y="140" width="98" height="10" fill="#242C40"/><rect x="76" y="174" width="98" height="10" fill="#3E7BFA"/><rect x="76" y="208" width="98" height="10" fill="#242C40"/><rect x="76" y="242" width="98" height="10" fill="#242C40"/><rect x="76" y="276" width="98" height="10" fill="#242C40"/>
+  <rect x="210" y="132" width="360" height="60" fill="#0A0E16" stroke="#1A2131" stroke-width="1"/>
+  <rect x="226" y="148" width="120" height="8" fill="#8A93A8"/>
+  <rect x="226" y="166" width="180" height="6" fill="#242C40"/>
+  <rect x="210" y="206" width="112" height="70" fill="#0A0E16" stroke="#1A2131" stroke-width="1"/><rect x="334" y="206" width="112" height="70" fill="#0A0E16" stroke="#1A2131" stroke-width="1"/><rect x="458" y="206" width="112" height="70" fill="#0A0E16" stroke="#1A2131" stroke-width="1"/>
+  <rect x="226" y="222" width="60" height="8" fill="#8A93A8"/><rect x="350" y="222" width="60" height="8" fill="#8A93A8"/><rect x="474" y="222" width="60" height="8" fill="#8A93A8"/>
+  <rect x="226" y="240" width="80" height="20" fill="#242C40"/><rect x="350" y="240" width="80" height="20" fill="#242C40"/><rect x="474" y="240" width="80" height="20" fill="#242C40"/>
+
+
+  <!-- category tag -->
+  <rect x="24" y="24" width="152" height="26" fill="#0A0E16" stroke="#242C40" stroke-width="1"/>
+  <text x="36" y="41" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="2" fill="#6AA1FF">WEB DEVELOPMENT</text>
+
+  <!-- placeholder watermark badge -->
+  <g transform="translate(426,342)">
+    <rect width="190" height="34" fill="#0A0E16" stroke="#242C40" stroke-width="1"/>
+    <circle cx="18" cy="17" r="4" fill="none" stroke="#8A93A8" stroke-width="1.4"/>
+    <line x1="18" y1="17" x2="18" y2="12" stroke="#8A93A8" stroke-width="1.4"/>
+    <line x1="18" y1="17" x2="21" y2="19" stroke="#8A93A8" stroke-width="1.4"/>
+    <text x="32" y="20" font-family="JetBrains Mono, monospace" font-size="9.5" letter-spacing="1.5" fill="#8A93A8">PREVIEW PLACEHOLDER</text>
+  </g>
+
+  <!-- project label bottom-left -->
+  <text x="24" y="376" font-family="Space Grotesk, sans-serif" font-size="15" fill="#F4F6FA" opacity="0.5">Internal Tooling Interface</text>
+</svg>
