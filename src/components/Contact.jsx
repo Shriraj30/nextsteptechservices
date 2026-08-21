@@ -104,14 +104,16 @@ export default function Contact({ prefillProject }) {
                   <Phone size={15} strokeWidth={1.5} /> +91 9765804303
                 </a>
                 <a href="mailto:nextsteptech@gmail.com" className="flex items-center gap-3 text-mute hover:text-ink transition-colors text-sm">
-                  <Mail size={15} strokeWidth={1.5} /> nextsteptech@gmail.com
+                  <Mail size={15} strokeWidth={1.5} /> nextsteptechservices@gmail.com
                 </a>
-                <a href="#" className="flex items-center gap-3 text-mute hover:text-ink transition-colors text-sm">
-                  <LinkedinIcon size={15} /> LinkedIn — @nextstep-technology
-                </a>
-                <a href="#" className="flex items-center gap-3 text-mute hover:text-ink transition-colors text-sm">
-                  <InstagramIcon size={15} /> Instagram — @nextstep.tech
-                </a>
+                <a
+  href="https://www.linkedin.com/in/nextstep-technology-services-33124342b/"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="flex items-center gap-3 text-mute hover:text-ink transition-colors text-sm"
+>
+  <LinkedinIcon size={15} /> LinkedIn — @NextStep Technology Services
+</a>
                 <a href="#" className="flex items-center gap-3 text-mute hover:text-ink transition-colors text-sm">
                   <WhatsappIcon size={15} /> WhatsApp — Chat with us
                 </a>

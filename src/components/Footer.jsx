@@ -22,14 +22,18 @@ export default function Footer() {
       <div className="container-px">
         <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-12">
           <div>
-            <p className="font-display font-semibold text-xl text-ink">NEXTSTEP</p>
-            <p className="font-mono text-[10px] tracking-widest2 uppercase text-mute mt-1">
-              Technology Services
-            </p>
-            <p className="text-mute text-sm mt-4 max-w-xs">
-              Your Next Step Starts Here.
-            </p>
-          </div>
+  <a href="#home" className="inline-flex items-center">
+    <img
+      src="/logo.png"
+      alt="NextStep Technology Services"
+      className="h-14 w-auto object-contain"
+    />
+  </a>
+
+  <p className="text-mute text-sm mt-4 max-w-xs">
+    Your Next Step Starts Here.
+  </p>
+</div>
 
           <div className="flex flex-col gap-3">
             <p className="font-mono text-[10px] tracking-widest2 uppercase text-mute2 mb-1">
