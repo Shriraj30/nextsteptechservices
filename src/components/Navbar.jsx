@@ -17,13 +17,16 @@ export default function Navbar() {
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
+
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
+
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+
     return () => {
       document.body.style.overflow = "";
     };
@@ -38,15 +41,20 @@ export default function Navbar() {
       }`}
     >
       <nav className="container-px flex items-center justify-between">
-        <a href="#home" className="flex flex-col leading-none group">
-          <span className="font-display font-semibold text-lg tracking-tight text-ink">
-            NEXTSTEP
-          </span>
-          <span className="font-mono text-[9px] tracking-widest2 text-mute uppercase mt-0.5">
-            Technology Services
-          </span>
-        </a>
 
+        {/* Logo */}
+        <a
+  href="#home"
+  className="flex items-center group"
+>
+  <img
+    src="/logo.png"
+    alt="NextStep Technology Services"
+    className="h-12 w-auto object-contain"
+  />
+</a>
+
+        {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center gap-10">
           {LINKS.map((l) => (
             <a
@@ -59,6 +67,7 @@ export default function Navbar() {
           ))}
         </div>
 
+        {/* Desktop CTA */}
         <a
           href="#contact"
           className="hidden lg:inline-flex items-center gap-2 border border-line2 hover:border-blue-bright px-5 py-2.5 font-mono text-[11px] tracking-widest2 uppercase text-ink transition-colors"
@@ -66,6 +75,7 @@ export default function Navbar() {
           Start a Project
         </a>
 
+        {/* Mobile Menu Button */}
         <button
           onClick={() => setOpen(true)}
           aria-label="Open menu"
@@ -75,6 +85,7 @@ export default function Navbar() {
         </button>
       </nav>
 
+      {/* Mobile Menu */}
       <AnimatePresence>
         {open && (
           <motion.div
@@ -83,10 +94,31 @@ export default function Navbar() {
             exit={{ opacity: 0 }}
             className="fixed inset-0 bg-void z-[60] flex flex-col"
           >
+            {/* Mobile Header */}
             <div className="container-px flex items-center justify-between py-6 border-b border-line">
-              <span className="font-display font-semibold text-lg text-ink">
-                NEXTSTEP
-              </span>
+
+              <a
+                href="#home"
+                onClick={() => setOpen(false)}
+                className="flex items-center gap-3"
+              >
+                <img
+                  src="/logo.png"
+                  alt="NextStep Technology Services"
+                  className="h-9 w-9 object-contain"
+                />
+
+                <div className="flex flex-col leading-none">
+                  <span className="font-display font-semibold text-lg text-ink">
+                    NEXTSTEP
+                  </span>
+
+                  <span className="font-mono text-[8px] tracking-widest2 text-mute uppercase mt-1">
+                    Technology Services
+                  </span>
+                </div>
+              </a>
+
               <button
                 onClick={() => setOpen(false)}
                 aria-label="Close menu"
@@ -95,6 +127,8 @@ export default function Navbar() {
                 <X size={24} strokeWidth={1.5} />
               </button>
             </div>
+
+            {/* Mobile Links */}
             <div className="container-px flex flex-col gap-2 py-10">
               {LINKS.map((l, i) => (
                 <motion.a
@@ -109,6 +143,7 @@ export default function Navbar() {
                   {l.label}
                 </motion.a>
               ))}
+
               <a
                 href="#contact"
                 onClick={() => setOpen(false)}
